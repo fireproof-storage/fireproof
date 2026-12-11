@@ -15,10 +15,10 @@ export const ClerkEmailTemplateClaimSchema = z.object({
   email: z.string(),
   email_verified: z.boolean(),
   external_id: z.string().nullable().optional(),
-  first: z.string(),
-  image_url: z.string(),
-  last: z.string(),
-  name: z.string().nullable(),
+  first: z.string().default(""),
+  image_url: z.string().default(""),
+  last: z.string().default(""),
+  name: z.string().nullable().default(null),
   public_meta: z.unknown(),
 });
 
